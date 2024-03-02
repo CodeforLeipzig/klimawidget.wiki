@@ -6,10 +6,11 @@ Wordpress Plugin
 
 Visualisierungs-Bibliotheken Alternativen
 * https://www.chartjs.org/
-* https://plotly.com/r/
+* https://plotly.com/
 * https://d3js.org
 
-Visualisierungs-Frameworks
+Visualisierungs-Frameworks (als Inspirationsquelle für Diagramme zusammenklicken)
 * https://grafana.com/
-* 
+* https://carto.com/
+* https://www.datawrapper.de/
 
