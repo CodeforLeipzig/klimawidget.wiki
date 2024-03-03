@@ -2,8 +2,8 @@
 * Klimadashboard API: https://klimadashboard.danielgerber.eu/admin/docs
 * Daten für Ausbau für Photovoltaik: https://klimadashboard.danielgerber.eu/kommunen/14713000/Leipzig
 * Example API Call: 
-** Insgesamt: https://klimadashboard.danielgerber.eu/api/mastr-units/state/statistics-for-interval?interval=YEAR&property=GROSS_POWER&energySource=SOLAR_POWER&aggregateFunction=SUM
-** nur für Leipzig: https://klimadashboard.danielgerber.eu/api/mastr-units/14713000/statistics-for-interval?interval=YEAR&property=GROSS_POWER&energySource=SOLAR_POWER&aggregateFunction=SUM
+  * Insgesamt: https://klimadashboard.danielgerber.eu/api/mastr-units/state/statistics-for-interval?interval=YEAR&property=GROSS_POWER&energySource=SOLAR_POWER&aggregateFunction=SUM
+  * nur für Leipzig: https://klimadashboard.danielgerber.eu/api/mastr-units/14713000/statistics-for-interval?interval=YEAR&property=GROSS_POWER&energySource=SOLAR_POWER&aggregateFunction=SUM
 
 Insgesamt:
 ```
