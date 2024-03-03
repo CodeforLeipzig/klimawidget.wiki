@@ -6,6 +6,10 @@
   * nur für Leipzig: https://klimadashboard.danielgerber.eu/api/mastr-units/14713000/statistics-for-interval?interval=YEAR&property=GROSS_POWER&energySource=SOLAR_POWER&aggregateFunction=SUM
 
 Insgesamt:
+
+<details>
+  <summary>Aufklappen</summary>
+  
 ```
 {
   "results": [
@@ -143,8 +147,12 @@ Insgesamt:
   "millis": 167
 }
 ```
+</details>
+
 
 Nur für Leipzig:
+<details>
+  <summary>Aufklappen</summary>
 ```
 {
   "results": [
@@ -282,6 +290,7 @@ Nur für Leipzig:
   "millis": 166
 }
 ```
+</details>
 
 ## Wordpress Plugin
 * Wordpress Entwicklungsumgebung aufsetzen: https://unsere-schule.org/wordpress/wordpress-entwicklungsumgebung-einrichten/https://unsere-schule.org/wordpress/wordpress-entwicklungsumgebung-einrichten/
