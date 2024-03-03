@@ -1,3 +1,4 @@
+## API
 * Klimadashboard API: https://klimadashboard.danielgerber.eu/admin/docs
 * Daten für Ausbau für Photovoltaik: https://klimadashboard.danielgerber.eu/kommunen/14713000/Leipzig
 * Example API Call: https://klimadashboard.danielgerber.eu/api/mastr-units/state/statistics-for-interval?interval=YEAR&property=GROSS_POWER&energySource=SOLAR_POWER&aggregateFunction=SUM
@@ -140,14 +141,15 @@
 }
 ```
 
-Wordpress Plugin
+## Wordpress Plugin
+* Wordpress Entwicklungsumgebung aufsetzen: https://unsere-schule.org/wordpress/wordpress-entwicklungsumgebung-einrichten/https://unsere-schule.org/wordpress/wordpress-entwicklungsumgebung-einrichten/
 
-Visualisierungs-Bibliotheken Alternativen
+## Visualisierungs-Bibliotheken Alternativen
 * https://www.chartjs.org/
 * https://plotly.com/
 * https://d3js.org
 
-Visualisierungs-Frameworks (als Inspirationsquelle für Diagramme zusammenklicken)
+## Visualisierungs-Frameworks (als Inspirationsquelle für Diagramme zusammenklicken)
 * https://grafana.com/
 * https://carto.com/
 * https://www.datawrapper.de/
