@@ -1,8 +1,11 @@
 ## API
 * Klimadashboard API: https://klimadashboard.danielgerber.eu/admin/docs
 * Daten für Ausbau für Photovoltaik: https://klimadashboard.danielgerber.eu/kommunen/14713000/Leipzig
-* Example API Call: https://klimadashboard.danielgerber.eu/api/mastr-units/state/statistics-for-interval?interval=YEAR&property=GROSS_POWER&energySource=SOLAR_POWER&aggregateFunction=SUM
+* Example API Call: 
+** Insgesamt: https://klimadashboard.danielgerber.eu/api/mastr-units/state/statistics-for-interval?interval=YEAR&property=GROSS_POWER&energySource=SOLAR_POWER&aggregateFunction=SUM
+** nur für Leipzig: https://klimadashboard.danielgerber.eu/api/mastr-units/14713000/statistics-for-interval?interval=YEAR&property=GROSS_POWER&energySource=SOLAR_POWER&aggregateFunction=SUM
 
+Insgesamt:
 ```
 {
   "results": [
@@ -138,6 +141,145 @@
   "propertyName": "GROSS_POWER",
   "energySource": "SOLAR_POWER",
   "millis": 167
+}
+```
+
+Nur für Leipzig:
+```
+{
+  "results": [
+    {
+      "count": 4,
+      "date": "2000",
+      "aggregate": 9.620000000000001
+    },
+    {
+      "count": 16,
+      "date": "2001",
+      "aggregate": 42.64
+    },
+    {
+      "count": 14,
+      "date": "2002",
+      "aggregate": 52.349
+    },
+    {
+      "count": 8,
+      "date": "2003",
+      "aggregate": 25.005000000000003
+    },
+    {
+      "count": 32,
+      "date": "2004",
+      "aggregate": 145.67499999999998
+    },
+    {
+      "count": 29,
+      "date": "2005",
+      "aggregate": 273.967
+    },
+    {
+      "count": 59,
+      "date": "2006",
+      "aggregate": 409.658
+    },
+    {
+      "count": 57,
+      "date": "2007",
+      "aggregate": 380.15
+    },
+    {
+      "count": 91,
+      "date": "2008",
+      "aggregate": 786.2059999999999
+    },
+    {
+      "count": 149,
+      "date": "2009",
+      "aggregate": 2257.5769999999993
+    },
+    {
+      "count": 211,
+      "date": "2010",
+      "aggregate": 8482.929999999997
+    },
+    {
+      "count": 275,
+      "date": "2011",
+      "aggregate": 17981.873000000007
+    },
+    {
+      "count": 234,
+      "date": "2012",
+      "aggregate": 8575.164000000002
+    },
+    {
+      "count": 208,
+      "date": "2013",
+      "aggregate": 4542.180000000001
+    },
+    {
+      "count": 177,
+      "date": "2014",
+      "aggregate": 6834.767
+    },
+    {
+      "count": 117,
+      "date": "2015",
+      "aggregate": 1731.488
+    },
+    {
+      "count": 145,
+      "date": "2016",
+      "aggregate": 7505.976000000001
+    },
+    {
+      "count": 145,
+      "date": "2017",
+      "aggregate": 5218.228
+    },
+    {
+      "count": 180,
+      "date": "2018",
+      "aggregate": 5228.709000000001
+    },
+    {
+      "count": 250,
+      "date": "2019",
+      "aggregate": 10129.983
+    },
+    {
+      "count": 449,
+      "date": "2020",
+      "aggregate": 6752.390000000001
+    },
+    {
+      "count": 498,
+      "date": "2021",
+      "aggregate": 6683.718999999997
+    },
+    {
+      "count": 1095,
+      "date": "2022",
+      "aggregate": 13194.865000000013
+    },
+    {
+      "count": 3171,
+      "date": "2023",
+      "aggregate": 32283.391000000018
+    },
+    {
+      "count": 264,
+      "date": "2024",
+      "aggregate": 1864.1219999999996
+    }
+  ],
+  "ags": "14713000",
+  "aggregateFunction": "SUM",
+  "intervalFormat": "YEAR",
+  "propertyName": "GROSS_POWER",
+  "energySource": "SOLAR_POWER",
+  "millis": 166
 }
 ```
 
