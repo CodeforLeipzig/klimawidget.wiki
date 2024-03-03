@@ -296,3 +296,19 @@ Nur für Leipzig:
 * https://carto.com/
 * https://www.datawrapper.de/
 
+## Parametrisierung
+* **Region:** Insgesamt, Stadt
+* **Zeitaggregation:** Jahr, Monat, Woche
+* **Einschränkung Jahresspanne:** 2000 - 2024, 2020 - 2024
+* **Diagrammart:**
+  * Punktdiagramm 
+  * Liniendiagramm
+  * Säulendiagramm
+* **Diagrammüberschrift:** Text + Formatierung, z.B. Fotovoltaik Zubau 2020 bis 2024 in kW
+* **Beschriftung X-Achse:** Name + Maßeinheit, z.B. Monat/Jahr
+* **Beschriftung Y-Achse:** Name + Maßeinheit, Kilowatt kw
+* **Mapping Labels für X-Achse:** z.B. Mai 2022, 02/2022, 02.2022
+* **Datenumrechnung:** z.B. https://www.rapidtables.org/de/convert/power/how-kw-to-ton.html (hat auch Auswirkung auf Y-Labels)
+* Mapping Labels für Y-Achse: z.B. Anzahl Kommastellen
+* Hover für Messpunkt: Formatierung
+ 
