@@ -297,50 +297,9 @@ Nur für Leipzig:
 * https://www.datawrapper.de/
 
 ## Parametrisierung
-### Daten
 * **Region:** Insgesamt, Stadt
-* **Zeitaggregation (interval):** Jahr, Monat, Woche
-  * YEAR
-  * MONTH
-  * WEEK
-  * source: https://gitlab.com/gerbsen/climate-dashboard/-/blob/develop/src/main/webapp/app/entities/models/mastr-unit-for-interval-statistics.model.ts?ref_type=heads
-* **Energiequelle (energySource):** 
-  * WIND
-  * SOLAR_POWER
-  * OTHER_GASES
-  * MINERAL_OIL_PRODUCTS
-  * STORAGE
-  * WATER
-  * SLUDGE
-  * BIOMASS
-  * SOLAR_POWER
-  * NATURAL_GAS
-  * WIND
-  * GEOTHERMICS
-  * MINE_GAS
-  * SOLAR_THERMICS
-  * LIGNITE_COAL
-  * NONE_BIOGENIC_WASTE
-  * HEAT
-  * source: https://gitlab.com/gerbsen/climate-dashboard/-/blob/develop/src/main/webapp/app/entities/models/mastr-unit-for-interval-statistics.model.ts?ref_type=heads
-* **Messwert (property):** 
-  * GROSS_POWER
-  * NUMBER_OF_SOLAR_MODULES
-  * HUB_HEIGHT_WINDTURBINE
-  * ROTOR_DIAMETER_WINDTURBINE
-  * NET_NOMINAL_CAPACITY
-  * USEABLE_STORAGE_CAPACITY
-  * source: https://gitlab.com/gerbsen/climate-dashboard/-/blob/develop/src/main/webapp/app/entities/models/mastr-unit-for-interval-statistics.model.ts?ref_type=heads
-* **Aggregation (aggregateFunction)**:
-  * SUM
-  * MIN
-  * MAX
-  * AVG
-  * source: https://gitlab.com/gerbsen/climate-dashboard/-/blob/develop/src/main/webapp/app/entities/models/mastr-unit-for-interval-statistics.model.ts?ref_type=heads
-* **Einschränkung Jahresspanne:** 2000 - 2024, 2020 - 2024 (Filter auf "date" in Datensatz)
-  * Von-Jahr
-  * Bis-Jahr
-### Diagramm-Visualisierung
+* **Zeitaggregation:** Jahr, Monat, Woche
+* **Einschränkung Jahresspanne:** 2000 - 2024, 2020 - 2024
 * **Diagrammart:**
   * Punktdiagramm 
   * Liniendiagramm
@@ -352,4 +311,21 @@ Nur für Leipzig:
 * **Datenumrechnung:** z.B. https://www.rapidtables.org/de/convert/power/how-kw-to-ton.html (hat auch Auswirkung auf Y-Labels)
 * Mapping Labels für Y-Achse: z.B. Anzahl Kommastellen
 * Hover für Messpunkt: Formatierung
- 
+
+## Debugging
+* VSCode --> Ausführen --> Konfiguration hinzufügen
+* .vscode/launch.json 
+```
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "node-terminal",
+            "request": "launch",
+            "name": "Programm starten",
+            "command": "npm run start"
+        }
+    ]
+}
+```
+* Ausführen --> Debugging starten
