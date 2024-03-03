@@ -286,6 +286,19 @@ Nur für Leipzig:
 ## Wordpress Plugin
 * Wordpress Entwicklungsumgebung aufsetzen: https://unsere-schule.org/wordpress/wordpress-entwicklungsumgebung-einrichten/https://unsere-schule.org/wordpress/wordpress-entwicklungsumgebung-einrichten/
 
+Unser Widget ist als Plugin automatisch verfügbar:
+![image](https://github.com/CodeforLeipzig/klimawidget/assets/994131/ad4335ff-e830-4cd1-844b-5e5f41fe1103)
+
+Unser Widget-Plugin in Wordpress-Seite einfügen:
+![image](https://github.com/CodeforLeipzig/klimawidget/assets/994131/807fb488-5d4d-426a-98b1-d1f1472295a7)
+
+Widget konfigurieren:
+![image](https://github.com/CodeforLeipzig/klimawidget/assets/994131/5dfb914d-1a5a-4919-b3fd-5564c39f1ee8)
+
+Wordpress-Seite veröffentlichen:
+![image](https://github.com/CodeforLeipzig/klimawidget/assets/994131/dd57517d-3e1a-4a93-a874-1eaae5ca60ba)
+
+
 ## Visualisierungs-Bibliotheken Alternativen
 * https://www.chartjs.org/
 * https://plotly.com/
@@ -295,6 +308,10 @@ Nur für Leipzig:
 * https://grafana.com/
 * https://carto.com/
 * https://www.datawrapper.de/
+
+### Grafana
+![image](https://github.com/CodeforLeipzig/klimawidget/assets/994131/9fc93c83-30f8-4b78-9fae-0a0cbf213228)
+
 
 ## Parametrisierung
 * **Region:** Insgesamt, Stadt
