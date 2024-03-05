@@ -153,6 +153,7 @@ Insgesamt:
 Nur für Leipzig:
 <details>
   <summary>Aufklappen</summary>
+
 ```
 {
   "results": [
